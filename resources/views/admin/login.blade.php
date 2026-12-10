@@ -103,7 +103,7 @@
 
             <div class="mb-3">
                 <label for="email" class="form-label fw-bold">
-                    Email Address
+                    Email
                 </label>
 
                 <input type="email"
