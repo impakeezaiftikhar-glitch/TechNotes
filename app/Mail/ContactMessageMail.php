@@ -13,6 +13,7 @@ class ContactMessageMail extends Mailable
     use Queueable, SerializesModels;
 
     public $contactMessage;
+    
 
     public function __construct($contactMessage)
     {
