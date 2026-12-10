@@ -8,6 +8,7 @@ return [
         'SAFEPAY_BASE_URL',
         'https://sandbox.api.getsafepay.com'
     ),
+    
 
     'public_key' => env('SAFEPAY_PUBLIC_KEY'),
 
