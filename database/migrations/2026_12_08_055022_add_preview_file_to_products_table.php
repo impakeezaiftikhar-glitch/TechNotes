@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\Schema;
 return new class extends Migration
 {
     public function up(): void
+    
     {
         Schema::table('products', function (Blueprint $table) {
             $table->string('preview_file')->nullable()->after('pdf_file');
