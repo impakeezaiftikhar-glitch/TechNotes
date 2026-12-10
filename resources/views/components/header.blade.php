@@ -31,20 +31,33 @@
             </a>
 
             <!-- Navigation -->
-            <nav class="d-flex align-items-center gap-4">
-                <a href="/" class="header-link text-decoration-none fw-semibold">
-                    Home
-                </a>
+            @if (!request()->routeIs('shop.cart'))
+<nav class="d-flex align-items-center gap-4 flex-nowrap">
 
-                <a href="/about" class="header-link text-decoration-none fw-semibold">
-                    About
-                </a>
+    <a href="/" class="header-link text-decoration-none fw-semibold">Home</a>
 
-                <a href="/contact" class="header-link text-decoration-none fw-semibold">
-                    Contact
-                </a>
-            </nav>
+    <a href="/about" class="header-link text-decoration-none fw-semibold">About</a>
+
+    <a href="/contact" class="header-link text-decoration-none fw-semibold">Contact</a>
+
+    <a href="/shop" class="header-link text-decoration-none fw-semibold">Shop</a>
+    
+
+   <a href="{{ route('shop.cart') }}" class="header-link text-decoration-none fw-semibold position-relative">
+    <i class="bi bi-cart3"></i> Cart
+    
+
+    <span id="headerCartCount"
+          class="badge bg-dark rounded-pill"
+          style="font-size: 10px;">
+        0
+    </span>
+</a>
+
+</nav>
+@endif
 
         </div>
     </div>
+
 </header>

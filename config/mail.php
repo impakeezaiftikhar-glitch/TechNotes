@@ -1,10 +1,9 @@
 <?php
-
 return [
 
     /*
     |--------------------------------------------------------------------------
-    | Default Mailer
+    | | Default Mailer
     |--------------------------------------------------------------------------
     |
     | This option controls the default mailer that is used to send all email
@@ -13,6 +12,8 @@ return [
     | "mailers" array. Examples of each type of mailer are provided.
     |
     */
+
+
 
     'default' => env('MAIL_MAILER', 'log'),
 
